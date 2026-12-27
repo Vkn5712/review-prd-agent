@@ -1,0 +1,69 @@
+# What a complaint can be about. The product manager owns this file: edit it, relabel, and rerun.
+#
+# `harm` is a judgement, not a measurement: 3 = money is missing, 2 = cannot use the product, 1 = annoyed.
+# `out/ranking.json` shows how the order changes when these are wrong.
+
+[money_stuck]
+name = "Money left, payment did not arrive"
+harm = 3
+means = "Money was debited but the payment, recharge, order or transfer failed, is pending, or the refund has not come."
+
+[unauthorised]
+name = "Money taken without consent"
+harm = 3
+means = "A debit, subscription renewal or loan the person says they never agreed to, or a specific report of being defrauded of money."
+
+[payment_fails]
+name = "Payment does not go through"
+harm = 2
+means = "Paying, sending, adding money, scanning or withdrawing does not work. No money is said to be missing."
+
+[access]
+name = "Cannot get into the account"
+harm = 2
+means = "Login, OTP, blocked or frozen account, or not being able to close or recover an account."
+
+[kyc]
+name = "KYC cannot be completed"
+harm = 2
+means = "KYC or identity verification fails, is slow, is wrong, or is demanded again."
+
+[bank_link]
+name = "Bank account or UPI set-up fails"
+harm = 2
+means = "Adding a bank account or card, registering UPI, changing a UPI ID, or SIM verification for UPI does not work."
+
+[app_quality]
+name = "App is slow, crashes or will not open"
+harm = 2
+means = "Crashes, hangs, blank or loading screens, slowness, battery, storage, or broken after an update."
+
+[credit]
+name = "Postpaid, loan or card trouble"
+harm = 2
+means = "Pay-later, loans, credit cards or debit cards: eligibility, activation, dues, closing, or not being accepted."
+
+[support]
+name = "Support cannot be reached or does not help"
+harm = 2
+means = "Customer care is the only specific complaint. If another problem is named, use that problem instead."
+
+[rewards]
+name = "Cashback or reward missing or too small"
+harm = 1
+means = "Cashback, points, scratch cards, coupons, referral bonus or offers not paid, reduced, or misleading."
+
+[fees]
+name = "New or unexpected fees"
+harm = 1
+means = "Charges or commission on recharges, wallet, cards, transfers or bookings."
+
+[other]
+name = "Something else specific"
+harm = 1
+means = "A specific problem or request that fits nothing above, such as a missing feature, a shopping order, FASTag, adverts or confusing screens."
+
+[none]
+name = "No specific problem named"
+harm = 0
+means = "Only praise, only anger ('worst app', 'fraud app'), a question, or text that cannot be understood."

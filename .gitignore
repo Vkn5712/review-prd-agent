@@ -1,0 +1,7 @@
+out/cache/
+data/raw/
+__pycache__/
+.venv/
+.pytest_cache/
+site/
+out-own/
