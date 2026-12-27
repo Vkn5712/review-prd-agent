@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Timed session: you against the agent</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main style="padding-top:40px;padding-bottom:64px">
+  <p class="small"><a href="./">Back to the results</a></p>
+  <section id="intro" style="margin-top:0">
+    <h1 style="max-width:18ch;font-size:clamp(2rem,5vw,3rem)">How long does this take by hand?</h1>
+    <p>You tag 60 reviews the way the agent did, then read its draft. It takes about 15 to 20 minutes, and you can stop and come back.</p>
+    <ul>
+      <li>Pick the one problem that, if it were fixed, would most likely have prevented the review.</li>
+      <li>Support only counts if no other problem is named. Pick “No specific problem named” if you cannot tell.</li>
+      <li>Work at your normal pace. The clock stops when you pause or leave this tab.</li>
+      <li>You see the agent's answers only at the end. Nothing leaves your browser.</li>
+    </ul>
+    <button class="main" type="button" id="start">Start</button>
+  </section>
+  <section id="tagging" hidden style="margin-top:0">
+    <div class="row" style="justify-content:space-between"><h2 id="count" tabindex="-1"></h2><div class="row"><button type="button" id="back">Undo</button><button type="button" id="pause">Pause</button></div></div>
+    <progress id="bar" max="60" aria-label="Reviews tagged"></progress>
+    <div class="card"><p class="soft small" id="stars"></p><p class="text" id="text"></p></div>
+    <div class="themes" id="themes" role="group" aria-label="What is it about?"></div>
+  </section>
+  <section id="checking" hidden style="margin-top:0">
+    <h2 tabindex="-1" id="check-h">Now check the agent's draft</h2>
+    <p>Read it as if you had to send it to your team. Write down anything you would change. The clock is running.</p>
+    <article class="prd" id="prd"></article>
+    <p style="margin-top:24px"><label for="notes"><strong>What would you change?</strong></label></p>
+    <textarea id="notes"></textarea>
+    <p style="margin-top:14px"><button class="main" type="button" id="done">I am done checking</button></p>
+  </section>
+  <section id="result" hidden style="margin-top:0">
+    <h2 tabindex="-1" id="result-h">Your result</h2>
+    <div class="figures" id="figures"></div>
+    <p id="explain"></p>
+    <div class="row"><button class="main" type="button" id="save">Save session.json</button><button type="button" id="again">Start over</button></div>
+    <h3 style="margin-top:36px">Where you and the agent differ</h3>
+    <p class="soft">Neither is right by default. Many of these reviews name two problems.</p>
+    <div class="scroll" tabindex="0" role="region" aria-label="Differences"><table id="diff"></table></div>
+  </section>
+</main>
+<script type="application/json" id="data">/*DATA*/</script>
+<script type="module" src="time.js"></script>
+</body>
+</html>
