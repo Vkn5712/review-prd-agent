@@ -1,0 +1,328 @@
+{
+ "situations": [
+  {
+   "key": "send",
+   "name": "Sending money to another person or bank account",
+   "reviews": 24,
+   "share": 0.18461538461538463
+  },
+  {
+   "key": "merchant",
+   "name": "Paying a shop, online order, or rent",
+   "reviews": 15,
+   "share": 0.11538461538461539
+  },
+  {
+   "key": "own_money",
+   "name": "Moving own money between wallet, bank, or investments",
+   "reviews": 14,
+   "share": 0.1076923076923077
+  },
+  {
+   "key": "recharge",
+   "name": "Buying recharges, bill payments, or gift codes",
+   "reviews": 12,
+   "share": 0.09230769230769231
+  },
+  {
+   "key": "receive",
+   "name": "Waiting for incoming money or settlement from others",
+   "reviews": 10,
+   "share": 0.07692307692307693
+  },
+  {
+   "key": "travel",
+   "name": "Booking or cancelling travel tickets",
+   "reviews": 9,
+   "share": 0.06923076923076923
+  },
+  {
+   "key": "unclear",
+   "name": "Does not say",
+   "reviews": 46,
+   "share": 0.35384615384615387
+  }
+ ],
+ "steps": [
+  {
+   "why": "Reading real cases shows who is hurt, when, and what they were left not knowing, which shapes the requirements.",
+   "action": "read",
+   "theme": "money_stuck",
+   "words": "",
+   "found": "Q1 (1 stars, 459 votes): \"My brother send me 72 in my bank but not credited my balance and my balance was debited from my brother bank account. Even, i m not getting my, 72, rupees, don't trust in pay tm. Balance was debited and customers care also no response.\"\nQ2 (1 stars, 429 votes): \"I dont what the problem with this app i am not receiving my refund. Really very very very disappointed worst experience in this app. I have raised tickets many times but your service is worst my wallet showing transaction successful but My redeem code transaction is in processing and after that showing failed 😠😠😠😠😠\"\nQ3 (1 stars, 323 votes): \"Am really really tired to contact your castomer care.. There is no option to talk to then direct ly.. From my bank money deducted to paytm but no one is there to help me. It is very urgent for me., Please help me\"\nQ4 (3 stars, 203 votes): \"The worst payment app. I have done the recharge of jio the money get deducted from my account while the services are not given. They are not giving refund also. When the transaction go smoothly it is ok but whenever there is an issue they doesn't resolve them. The worst customer care in the world of this company.\"\nQ5 (1 stars, 58 votes): \"Would not recommend for any types of transaction As some times money will be debited from your account and not credited in client account So basically your money is gone and you have to contact customer service a lot in order to get your money back , that to after weeks, highly disappointed by paytm Would not recommend\"\nQ6 (1 stars, 49 votes): \"Very Horrible exerience in this App, My UPI recharge failed on 19 october, still i didnt get my refund back. Paytm customer care is worst, i cannot able to contact customer care, very worst service in Paytm. Dont know whom to contact to get my amount back. One star is also not worth giving.\"\nQ7 (1 stars, 48 votes): \"Very worst app..holding payments, whatever transaction you do they will hold our money for two days, what can we do in emergency situations if they do like this. Customer service is entirely useless, doing such kind of fraudulent things...better dont use paytm further\"\nQ8 (1 stars, 47 votes): \"If it is possible I would have been given it 0 star I have done a rent payment of 50000 now it's more than 30 hours but receiver had not got money. There is no one to hear. The worst you can think of paytm is it. Not try to pay rent through it sometimes if your payment sticks then no one will hear you. Thank you\"\nQ9 (1 stars, 41 votes): \"Worst customer care service for payment services. Take more time to scan codes and usually money gets stuck during transaction once a week.\"\nQ10 (1 stars, 32 votes): \"My money has been deducted although the payment failed. It's already been a month but the 24/7 help doesn't load and I haven't got refund. So look into the matter. This has been happening for a couple of months now. If this is the case then I'll have to uninstall the app.\""
+  },
+  {
+   "why": "Knowing how long people say they have waited would set the deadline by which the app must resolve or refund a stuck payment.",
+   "action": "waiting",
+   "theme": "money_stuck",
+   "words": "",
+   "found": "F22 = 451: 'Money left, payment did not arrive' reviews that name a length of time\nF23 = 3 days: median length of time they name\nF24 = 36%: of those that name a length of time say a week or longer"
+  },
+  {
+   "why": "Shows how many people were left not knowing where their money is or when it returns, which decides whether status and refund dates lead the requirements.",
+   "action": "search",
+   "theme": "money_stuck",
+   "words": "refund, pending, processing, status, no response, no reply, customer care",
+   "found": "F25 = 42%: of 'Money left, payment did not arrive' reviews contain any of: refund, pending, processing, status, no response, no reply, customer care"
+  },
+  {
+   "why": "Knowing how much money people name as stuck shows how badly they are hurt and whether large payments need faster escalation.",
+   "action": "money",
+   "theme": "money_stuck",
+   "words": "",
+   "found": "F26 = 335: 'Money left, payment did not arrive' reviews that name an amount in rupees\nF27 = ₹1,000: median amount they name (as people write it, not checked)"
+  },
+  {
+   "why": "Reading reviews that mention a failed, pending or successful status would show what people were told while their money was missing, which decides the status and refund-date requirements.",
+   "action": "read",
+   "theme": "money_stuck",
+   "words": "pending, processing, status, successful",
+   "found": "Q2 (1 stars, 429 votes): \"I dont what the problem with this app i am not receiving my refund. Really very very very disappointed worst experience in this app. I have raised tickets many times but your service is worst my wallet showing transaction successful but My redeem code transaction is in processing and after that showing failed 😠😠😠😠😠\"\nQ11 (1 stars, 23 votes): \"I paid electricity bill of Rs 7045 using paytm on [number]. Payment was successful but the money is not received in DHBVN electricity board account. There is no customer care number of paytm. Very bad service. This is the world's worst app. Don't use it.\"\nQ12 (1 stars, 19 votes): \"One of the worst payment app I have created fixed deposit on 15 September my money was debited from my Paytm bank account but amount is still showing pending and customer service they all me to wait for 2 /3 days but till I didn't get resolution so m not using your payment app anymore ...\"\nQ13 (1 stars, 12 votes): \"So many payment issues..... when any payment or recharge is done,the payment is processing and taking lots of time to process.so when the payment should be done urgent,we pay another money and both money will be credited from my account....waste app\"\nQ14 (1 stars, 11 votes): \"I have lost money from my wallet for an unsuccessful transaction,but I couldn't get the refund after ten days, and can't make complaint through 24/7 support, because they don't have appropriate options,and can't connect to a customer care executive\"\nQ15 (1 stars, 8 votes): \"It is one of the worst app in playstore it is fraud company it doesn't give any amount of money when we refer. I referred two of my friends but I didn't get money. For Somedays it shown as pending then it removed those money from the pending list also. I have mailed few times but they didn't respond\"\nQ16 (1 stars, 8 votes): \"I just payed my mobile recharge,the amount can debited from my bank account. But the recharge is not successfully done. The amount can't be refunded!.\"\nQ17 (1 stars, 6 votes): \"Whenever my bank servers have low success rate, the app automatically freezes the account but when I try with other UPI apps, The transactions are done successfully. Stop trying to advertise payments bank everytime.\"\nQ18 (1 stars, 6 votes): \"The customer care service is very slow I have a ticket from last 8 days still it's pending and I lost my money I didn't even get a reply from last 4 days worst service ever\"\nQ19 (1 stars, 5 votes): \"This app is giving me very bad experience as most of my mobile recharges that I had recently are done successfully 2 times (exactly toh say 1st time successful and then 2nd time unsuccessful and then the 3rd time again successful ) . Most of sections of this app doesn't even load .\""
+  },
+  {
+   "action": "replies",
+   "theme": "money_stuck",
+   "why": "Shows whether people with stuck money get any timely answer in public, which decides how much the document must ask for proactive status and a route to a person.",
+   "words": "",
+   "found": "F28 = 88%: of 'Money left, payment did not arrive' reviews got a public reply from Paytm\nF29 = 26 minutes: median time until that reply\nF30 = 99%: of those replies open with the same sentence as at least a hundred other replies"
+  }
+ ],
+ "facts": {
+  "F1": {
+   "value": "18%",
+   "means": "of 130 'Money left, payment did not arrive' reviews read closely: Sending money to another person or bank account"
+  },
+  "F2": {
+   "value": "12%",
+   "means": "of 130 'Money left, payment did not arrive' reviews read closely: Paying a shop, online order, or rent"
+  },
+  "F3": {
+   "value": "11%",
+   "means": "of 130 'Money left, payment did not arrive' reviews read closely: Moving own money between wallet, bank, or investments"
+  },
+  "F4": {
+   "value": "9%",
+   "means": "of 130 'Money left, payment did not arrive' reviews read closely: Buying recharges, bill payments, or gift codes"
+  },
+  "F5": {
+   "value": "8%",
+   "means": "of 130 'Money left, payment did not arrive' reviews read closely: Waiting for incoming money or settlement from others"
+  },
+  "F6": {
+   "value": "7%",
+   "means": "of 130 'Money left, payment did not arrive' reviews read closely: Booking or cancelling travel tickets"
+  },
+  "F7": {
+   "value": "35%",
+   "means": "of 130 'Money left, payment did not arrive' reviews read closely: Does not say"
+  },
+  "F8": {
+   "value": "137,907",
+   "means": "Paytm reviews read, 29 Jul 2021 to 18 Nov 2021"
+  },
+  "F9": {
+   "value": "14,170",
+   "means": "of them have 1 to 3 stars and at least five words ('complaints')"
+  },
+  "F10": {
+   "value": "16%",
+   "means": "share of complaints with a named problem that are about 'Money left, payment did not arrive' [money_stuck], priority rank 1, 95% interval 13% to 18%"
+  },
+  "F11": {
+   "value": "8.7%",
+   "means": "share of complaints with a named problem that are about 'Support cannot be reached or does not help' [support], priority rank 2, 95% interval 6.9% to 11%"
+  },
+  "F12": {
+   "value": "7.4%",
+   "means": "share of complaints with a named problem that are about 'KYC cannot be completed' [kyc], priority rank 3, 95% interval 6.2% to 8.5%"
+  },
+  "F13": {
+   "value": "9.3%",
+   "means": "share of complaints with a named problem that are about 'Cannot get into the account' [access], priority rank 4, 95% interval 7.8% to 11%"
+  },
+  "F14": {
+   "value": "19%",
+   "means": "share of complaints with a named problem that are about 'Cashback or reward missing or too small' [rewards], priority rank 5, 95% interval 17% to 20%"
+  },
+  "F15": {
+   "value": "4.4%",
+   "means": "share of complaints with a named problem that are about 'Postpaid, loan or card trouble' [credit], priority rank 6, 95% interval 3.3% to 5.5%"
+  },
+  "F16": {
+   "value": "4.0%",
+   "means": "share of complaints with a named problem that are about 'Money taken without consent' [unauthorised], priority rank 7, 95% interval 2.6% to 5.4%"
+  },
+  "F17": {
+   "value": "8.3%",
+   "means": "share of complaints with a named problem that are about 'App is slow, crashes or will not open' [app_quality], priority rank 8, 95% interval 6.5% to 10%"
+  },
+  "F18": {
+   "value": "7.7%",
+   "means": "share of complaints with a named problem that are about 'Payment does not go through' [payment_fails], priority rank 9, 95% interval 5.5% to 10%"
+  },
+  "F19": {
+   "value": "10%",
+   "means": "share of complaints with a named problem that are about 'Something else specific' [other], priority rank 10, 95% interval 7.8% to 13%"
+  },
+  "F20": {
+   "value": "2.6%",
+   "means": "share of complaints with a named problem that are about 'Bank account or UPI set-up fails' [bank_link], priority rank 11, 95% interval 1.1% to 4.2%"
+  },
+  "F21": {
+   "value": "2.9%",
+   "means": "share of complaints with a named problem that are about 'New or unexpected fees' [fees], priority rank 12, 95% interval 1.9% to 4.0%"
+  },
+  "F22": {
+   "value": "451",
+   "means": "'Money left, payment did not arrive' reviews that name a length of time"
+  },
+  "F23": {
+   "value": "3 days",
+   "means": "median length of time they name"
+  },
+  "F24": {
+   "value": "36%",
+   "means": "of those that name a length of time say a week or longer"
+  },
+  "F25": {
+   "value": "42%",
+   "means": "of 'Money left, payment did not arrive' reviews contain any of: refund, pending, processing, status, no response, no reply, customer care"
+  },
+  "F26": {
+   "value": "335",
+   "means": "'Money left, payment did not arrive' reviews that name an amount in rupees"
+  },
+  "F27": {
+   "value": "₹1,000",
+   "means": "median amount they name (as people write it, not checked)"
+  },
+  "F28": {
+   "value": "88%",
+   "means": "of 'Money left, payment did not arrive' reviews got a public reply from Paytm"
+  },
+  "F29": {
+   "value": "26 minutes",
+   "means": "median time until that reply"
+  },
+  "F30": {
+   "value": "99%",
+   "means": "of those replies open with the same sentence as at least a hundred other replies"
+  }
+ },
+ "quotes": {
+  "Q1": {
+   "id": "a1848b432023",
+   "text": "My brother send me 72 in my bank but not credited my balance and my balance was debited from my brother bank account. Even, i m not getting my, 72, rupees, don't trust in pay tm. Balance was debited and customers care also no response.",
+   "stars": 1,
+   "at": "06 Nov 2021"
+  },
+  "Q2": {
+   "id": "d3d8fb02d0f3",
+   "text": "I dont what the problem with this app i am not receiving my refund. Really very very very disappointed worst experience in this app. I have raised tickets many times but your service is worst my wallet showing transaction successful but My redeem code transaction is in processing and after that showing failed 😠😠😠😠😠",
+   "stars": 1,
+   "at": "09 Aug 2021"
+  },
+  "Q3": {
+   "id": "00e77c52cbb1",
+   "text": "Am really really tired to contact your castomer care.. There is no option to talk to then direct ly.. From my bank money deducted to paytm but no one is there to help me. It is very urgent for me., Please help me",
+   "stars": 1,
+   "at": "08 Nov 2021"
+  },
+  "Q4": {
+   "id": "2a5db34c4799",
+   "text": "The worst payment app. I have done the recharge of jio the money get deducted from my account while the services are not given. They are not giving refund also. When the transaction go smoothly it is ok but whenever there is an issue they doesn't resolve them. The worst customer care in the world of this company.",
+   "stars": 3,
+   "at": "21 Oct 2021"
+  },
+  "Q5": {
+   "id": "c510312677db",
+   "text": "Would not recommend for any types of transaction As some times money will be debited from your account and not credited in client account So basically your money is gone and you have to contact customer service a lot in order to get your money back , that to after weeks, highly disappointed by paytm Would not recommend",
+   "stars": 1,
+   "at": "26 Oct 2021"
+  },
+  "Q6": {
+   "id": "6ebb265b762f",
+   "text": "Very Horrible exerience in this App, My UPI recharge failed on 19 october, still i didnt get my refund back. Paytm customer care is worst, i cannot able to contact customer care, very worst service in Paytm. Dont know whom to contact to get my amount back. One star is also not worth giving.",
+   "stars": 1,
+   "at": "23 Oct 2021"
+  },
+  "Q7": {
+   "id": "48197419a043",
+   "text": "Very worst app..holding payments, whatever transaction you do they will hold our money for two days, what can we do in emergency situations if they do like this. Customer service is entirely useless, doing such kind of fraudulent things...better dont use paytm further",
+   "stars": 1,
+   "at": "29 Sep 2021"
+  },
+  "Q8": {
+   "id": "7909801a9426",
+   "text": "If it is possible I would have been given it 0 star I have done a rent payment of 50000 now it's more than 30 hours but receiver had not got money. There is no one to hear. The worst you can think of paytm is it. Not try to pay rent through it sometimes if your payment sticks then no one will hear you. Thank you",
+   "stars": 1,
+   "at": "31 Oct 2021"
+  },
+  "Q9": {
+   "id": "4389b10b790e",
+   "text": "Worst customer care service for payment services. Take more time to scan codes and usually money gets stuck during transaction once a week.",
+   "stars": 1,
+   "at": "10 Aug 2021"
+  },
+  "Q10": {
+   "id": "08975c07c50f",
+   "text": "My money has been deducted although the payment failed. It's already been a month but the 24/7 help doesn't load and I haven't got refund. So look into the matter. This has been happening for a couple of months now. If this is the case then I'll have to uninstall the app.",
+   "stars": 1,
+   "at": "13 Sep 2021"
+  },
+  "Q11": {
+   "id": "06c25ce29bcf",
+   "text": "I paid electricity bill of Rs 7045 using paytm on [number]. Payment was successful but the money is not received in DHBVN electricity board account. There is no customer care number of paytm. Very bad service. This is the world's worst app. Don't use it.",
+   "stars": 1,
+   "at": "29 Sep 2021"
+  },
+  "Q12": {
+   "id": "8e307676f221",
+   "text": "One of the worst payment app I have created fixed deposit on 15 September my money was debited from my Paytm bank account but amount is still showing pending and customer service they all me to wait for 2 /3 days but till I didn't get resolution so m not using your payment app anymore ...",
+   "stars": 1,
+   "at": "20 Sep 2021"
+  },
+  "Q13": {
+   "id": "0f83ea3651f4",
+   "text": "So many payment issues..... when any payment or recharge is done,the payment is processing and taking lots of time to process.so when the payment should be done urgent,we pay another money and both money will be credited from my account....waste app",
+   "stars": 1,
+   "at": "01 Oct 2021"
+  },
+  "Q14": {
+   "id": "c78fc6f08128",
+   "text": "I have lost money from my wallet for an unsuccessful transaction,but I couldn't get the refund after ten days, and can't make complaint through 24/7 support, because they don't have appropriate options,and can't connect to a customer care executive",
+   "stars": 1,
+   "at": "18 Oct 2021"
+  },
+  "Q15": {
+   "id": "3e4ed6893d33",
+   "text": "It is one of the worst app in playstore it is fraud company it doesn't give any amount of money when we refer. I referred two of my friends but I didn't get money. For Somedays it shown as pending then it removed those money from the pending list also. I have mailed few times but they didn't respond",
+   "stars": 1,
+   "at": "12 Oct 2021"
+  },
+  "Q16": {
+   "id": "23934221b62b",
+   "text": "I just payed my mobile recharge,the amount can debited from my bank account. But the recharge is not successfully done. The amount can't be refunded!.",
+   "stars": 1,
+   "at": "05 Sep 2021"
+  },
+  "Q17": {
+   "id": "215a3cef4eb9",
+   "text": "Whenever my bank servers have low success rate, the app automatically freezes the account but when I try with other UPI apps, The transactions are done successfully. Stop trying to advertise payments bank everytime.",
+   "stars": 1,
+   "at": "21 Oct 2021"
+  },
+  "Q18": {
+   "id": "99140900d173",
+   "text": "The customer care service is very slow I have a ticket from last 8 days still it's pending and I lost my money I didn't even get a reply from last 4 days worst service ever",
+   "stars": 1,
+   "at": "17 Sep 2021"
+  },
+  "Q19": {
+   "id": "047fa8fe6636",
+   "text": "This app is giving me very bad experience as most of my mobile recharges that I had recently are done successfully 2 times (exactly toh say 1st time successful and then 2nd time unsuccessful and then the 3rd time again successful ) . Most of sections of this app doesn't even load .",
+   "stars": 1,
+   "at": "09 Sep 2021"
+  }
+ }
+}

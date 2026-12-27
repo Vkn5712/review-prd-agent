@@ -1,0 +1,78 @@
+{
+ "claude_with_itself": {
+  "reviews": 300,
+  "agreement": 0.957
+ },
+ "small_model": {
+  "reviews": 1500,
+  "agreement": 0.641,
+  "always_the_commonest": 0.133,
+  "themes": {
+   "money_stuck": {
+    "labelled": 166,
+    "precision": 0.7,
+    "recall": 0.76
+   },
+   "unauthorised": {
+    "labelled": 43,
+    "precision": 0.27,
+    "recall": 0.09
+   },
+   "payment_fails": {
+    "labelled": 143,
+    "precision": 0.49,
+    "recall": 0.45
+   },
+   "access": {
+    "labelled": 97,
+    "precision": 0.73,
+    "recall": 0.63
+   },
+   "kyc": {
+    "labelled": 49,
+    "precision": 0.92,
+    "recall": 0.67
+   },
+   "bank_link": {
+    "labelled": 91,
+    "precision": 0.6,
+    "recall": 0.6
+   },
+   "app_quality": {
+    "labelled": 135,
+    "precision": 0.55,
+    "recall": 0.59
+   },
+   "credit": {
+    "labelled": 34,
+    "precision": 0.78,
+    "recall": 0.62
+   },
+   "support": {
+    "labelled": 78,
+    "precision": 0.58,
+    "recall": 0.77
+   },
+   "rewards": {
+    "labelled": 187,
+    "precision": 0.96,
+    "recall": 0.83
+   },
+   "fees": {
+    "labelled": 81,
+    "precision": 0.78,
+    "recall": 0.78
+   },
+   "other": {
+    "labelled": 199,
+    "precision": 0.46,
+    "recall": 0.5
+   },
+   "none": {
+    "labelled": 197,
+    "precision": 0.62,
+    "recall": 0.71
+   }
+  }
+ }
+}

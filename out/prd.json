@@ -1,0 +1,59 @@
+{
+ "title": "Customers always know where their money is, and get it back",
+ "problem": "Paytm customers send money, pay a shop or buy a recharge. The money leaves their account, but the payment does not arrive. They describe unclear statuses, late refunds and no one to ask, sometimes with rent or a power bill at stake. One reviewer paid again while the first payment was still processing, and says both amounts were taken.",
+ "evidence": [
+  "This is our top-ranked problem: [[F10]] of complaints with a named problem are about it. Missing cashback is more common, at [[F14]], but here people are missing their own money.",
+  "Among reviews that name a length of time, the median is [[F23]], and [[F24]] say a week or longer. Among those that name an amount, the median is [[F27]].",
+  "Paytm replied publicly to [[F28]] of these reviews, in a median of [[F29]]. But [[F30]] of those replies open with a stock sentence.",
+  "A customer with no refund and no way to complain: [[Q14]]"
+ ],
+ "goal": "When money leaves an account and the payment does not arrive, the customer can see what is happening, and gets it delivered or refunded by a stated date without having to chase.",
+ "requirements": [
+  {
+   "priority": "Must",
+   "text": "The customer can open any payment and see whether the money has left their account, whether it has arrived, and whether a refund has started."
+  },
+  {
+   "priority": "Must",
+   "text": "Every stuck payment shows a date by which it will arrive or be refunded. If it has not arrived by then, the refund starts without the customer asking."
+  },
+  {
+   "priority": "Must",
+   "text": "The customer can report a stuck payment from that payment's page, and reach a person if the date is missed."
+  },
+  {
+   "priority": "Should",
+   "text": "A customer who tries to repeat a payment that is still processing is warned first, and can choose to wait or go ahead."
+  },
+  {
+   "priority": "Should",
+   "text": "The customer gets a message whenever the status or date changes, and can see the latest reply to their report."
+  }
+ ],
+ "metrics": [
+  {
+   "kind": "Main",
+   "name": "Share of payments where money left the account but was neither delivered nor refunded a day later. The payments data team must measure the starting value first.",
+   "target": "Half the starting value within 6 months"
+  },
+  {
+   "kind": "Must not get worse",
+   "name": "Share of all payments that succeed at the first try",
+   "target": "No lower than the starting value"
+  },
+  {
+   "kind": "Must not get worse",
+   "name": "Share of refunded payments that also reach the receiver",
+   "target": "No higher than the starting value"
+  }
+ ],
+ "not_doing": [
+  "Missing cashback and referral rewards. They are a separate problem and need their own document.",
+  "Faster or reworded public replies to app reviews. Replies are already quick."
+ ],
+ "open_questions": [
+  "Where do payments get stuck: at Paytm, the bank or the receiver? Payments engineering and partner banks can trace this.",
+  "What refund date can we promise for each payment type? Finance, legal and partner banks need to agree it.",
+  "These reviews are several years old. How often does this happen today, and for which payments? The payments data team can check; [[F7]] of the reviews read closely do not say what the payment was for."
+ ]
+}
