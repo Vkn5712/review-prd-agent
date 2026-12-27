@@ -2,6 +2,7 @@
 import argparse
 import json
 import shutil
+import sys
 import time
 
 import pandas as pd
@@ -101,6 +102,7 @@ def main() -> None:
         if name == "csv":
             c.add_argument("--app", required=True, help="the name of your app")
     a = p.parse_args()
+    sys.stdout.reconfigure(encoding="utf-8")      # a Windows console cannot print ₹ otherwise
     if a.do == "label":
         b = llm.Budget(a.budget)
         print(len(label.run(data.complaints(data.load()), b)), "labels,", f"${b.spent:.2f}")
