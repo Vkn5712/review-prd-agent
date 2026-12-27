@@ -223,3 +223,11 @@ def test_a_cached_answer_is_free_but_still_reports_its_cost(tmp_path, monkeypatc
     first, again = llm.Budget(1), llm.Budget(1)
     assert llm.ask("s", "p", {}, first) == llm.ask("s", "p", {}, again) == {"x": 1}
     assert (first.spent, again.spent) == (0.2, 0) and first.usd == again.usd == 0.2 and again.calls == 1
+
+
+def test_an_estimate_is_never_logged_as_timed(tmp_path):
+    e = hours.estimated(pd.DataFrame({"text": ["word " * 238]}))
+    assert e["seconds_per_review"] == 61.6 and e["saved_hours"] == pytest.approx(385 * 61.63 / 3600 - 1 / 6, abs=0.01)
+    run = {"complaints": 1, "machine_minutes": 1, "usd": 1, "estimate": e}
+    hours.log(run, None, tmp_path / "h.csv"), hours.log(run, e | {"saved_hours": 2}, tmp_path / "h.csv")
+    assert list(pd.read_csv(tmp_path / "h.csv").basis) == ["estimate", "timed"]

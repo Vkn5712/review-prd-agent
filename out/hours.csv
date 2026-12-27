@@ -1,2 +1,2 @@
-date,complaints,machine_minutes,usd,manual_hours,checking_hours,saved_hours
-2026-12-27,14170,1.6,0.4,,,
+date,complaints,machine_minutes,usd,manual_hours,checking_hours,saved_hours,basis
+2026-12-27,14170,1.6,0.4,0.8,0.17,0.63,estimate

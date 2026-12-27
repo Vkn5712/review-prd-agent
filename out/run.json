@@ -12,5 +12,12 @@
  "machine_minutes": 1.6,
  "words": 518,
  "rounds": [],
- "reading_hours": 23.0
+ "reading_hours": 23.0,
+ "estimate": {
+  "words_per_review": 23.2,
+  "seconds_per_review": 7.5,
+  "manual_hours": 0.8,
+  "checking_hours": 0.17,
+  "saved_hours": 0.63
+ }
 }

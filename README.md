@@ -16,9 +16,16 @@ One report takes 1.6 minutes and $0.40 of Claude at list prices.
 
 ## Hours saved
 
-**Not claimed yet, because nobody has timed it.** The job it replaces is reading and tagging a random sample of 385 complaints by hand, then counting and ranking them.
+**About 38 minutes per report. This is an estimate: nobody has been timed yet.**
 
-To measure it, a person tags 60 random reviews against the clock without seeing the agent's answers, then reads and corrects the draft. The [timed session](https://vkn5712.github.io/review-prd-agent/time.html) does this in the browser and saves a file. `python -m reviewagent time session.json` turns the file into hours saved, and into how often the person and the agent agree. Every run adds a line to [`out/hours.csv`](out/hours.csv).
+| | |
+|---|---|
+| By hand: read and tag a random sample of 385 complaints | 48 min |
+| With the agent: a person checks the draft and its sources (my assumption) | 10 min |
+
+The 48 minutes come from published speeds: 23 words per review at 238 words a minute (Brysbaert, 2019), plus one decision and one key press (keystroke-level model; Card, Moran and Newell, 1980). Choosing among 13 themes probably takes longer. Counting, ranking and writing by hand are not included.
+
+To replace the estimate with a measurement, a person tags 60 random reviews against the clock without seeing the agent's answers, then reads and corrects the draft. The [timed session](https://vkn5712.github.io/review-prd-agent/time.html) does this in the browser and saves a file. `python -m reviewagent time session.json` turns the file into hours saved, and into how often the person and the agent agree. Every run adds a line to [`out/hours.csv`](out/hours.csv), marked as an estimate or timed.
 
 ## How it works
 

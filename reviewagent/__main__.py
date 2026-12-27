@@ -58,7 +58,7 @@ def run(reviews: pd.DataFrame, app: str, usd: float, ai: bool, out=OUT) -> None:
             "all_reviews": len(reviews), "from": f"{reviews[reviews.app == app]['at'].min():%d %b %Y}", "to": f"{reviews[reviews.app == app]['at'].max():%d %b %Y}",
             "ai": ai, "model": llm.MODEL if ai else None, "calls": budget.calls, "usd": round(budget.usd, 2),
             "machine_minutes": round((time.perf_counter() - start + budget.cached) / 60, 1), "words": agent.words(draft, e), "rounds": rounds,
-            "reading_hours": round(hours.reading_hours(mine), 1)}
+            "reading_hours": round(hours.reading_hours(mine), 1), "estimate": hours.estimated(mine)}
     if budget.spent:                                          # a rerun from the cache is not another report
         hours.log(info, hours.load(known), out / "hours.csv")
     weeks = rank.weekly(reviews, complaints, app).round(2)

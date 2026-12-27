@@ -108,8 +108,13 @@ if (hours) {
       [`${hours.saved_hours.toFixed(1)} h`, "saved per report"]].map(([v, t]) => el("div", {}, el("b", { textContent: v }), t))),
     el("p", { className: "soft", textContent: "Timed with one person. Writing the document by hand would come on top and is not counted." }));
 } else {
+  const e = run.estimate, min = (h) => `${Math.round(60 * h)} min`;
   $("hours").append(
-    el("p", { textContent: "Not claimed until it is timed. The job this replaces is tagging a random sample of 385 reviews by hand, then counting and ranking. A person does 60 of them blind against the clock, then checks the draft. That gives the hours saved, and how often the person agrees with the agent." }),
-    el("p", { textContent: `The agent's side is known: ${run.machine_minutes} minutes for this report, and $${run.usd.toFixed(2)} of Claude at list prices.` }));
+    el("p", {}, el("strong", { textContent: "An estimate. Nobody has been timed yet." })),
+    el("div", { className: "figures" }, ...[[min(e.manual_hours), `by hand: tagging 385 random reviews at ${e.seconds_per_review} seconds each`],
+      [min(e.checking_hours), "with the agent: a person checks the draft (my assumption)"], [min(e.saved_hours), "saved per report"]]
+      .map(([v, t]) => el("div", {}, el("b", { textContent: v }), t))),
+    el("p", { textContent: `The pace comes from published speeds: ${e.words_per_review} words read at 238 a minute, one decision and one key press. Choosing among 13 themes probably takes longer. Counting, ranking and writing by hand are not included.` }),
+    el("p", { textContent: `The agent's own side is measured: ${run.machine_minutes} minutes and $${run.usd.toFixed(2)} of Claude at list prices. The timed session replaces the estimate with a person's real pace, and shows how often they agree with the agent.` }));
 }
 $("hours").append(el("a", { className: "button main", href: "time.html", textContent: hours ? "Try the timed session" : "Start the timed session" }));
